@@ -1,6 +1,6 @@
-# The Solo Builder's Blueprint
+# Miqi & Wealth
 
-A responsive, static website for a faceless channel and resource hub about wealth, technology and permissionless leverage.
+A responsive, static website for the Miqi & Wealth brand, covering wealth, technology and business.
 
 ## Files
 - `index.html` — page structure and content
@@ -8,13 +8,14 @@ A responsive, static website for a faceless channel and resource hub about wealt
 - `script.js` — mobile navigation and small interactions
 
 ## Customize before publishing
-1. Replace the YouTube placeholder URLs in `index.html` with your channel and individual video URLs.
+1. Replace the sample video links with individual published video URLs when available.
 2. Replace the X/Twitter profile URL with the real profile.
-3. Replace the example Amazon and software destinations with your approved affiliate URLs. Do not imply an affiliate relationship unless you have one.
+3. Replace example book and software destinations with approved affiliate URLs. Do not imply an affiliate relationship unless you have one.
 4. Review all editorial content and publish genuinely original, useful articles.
 5. Keep the Amazon Associates disclosure visible if participating in the programme.
 
-Contact email: bagonzaimran07@gmail.com.
+YouTube: https://youtube.com/@miqiwealthtechnologybusiness  
+Contact: bagonzaimran07@gmail.com
 
 ## Publish with GitHub Pages
 1. Open this repository's **Settings**.
